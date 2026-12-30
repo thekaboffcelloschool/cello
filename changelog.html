@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Website Change Log | The Kaboff Cello School</title>
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#ffffff; --surface:#f6f6f6; --text:#242930; --text2:#4f4a4a; --muted:#6e6767;
+  --accent:#c8893a; --accent2:#8a5a10; --tint:rgba(200,137,58,.10); --border:rgba(36,41,48,.14);
+  --ink:#24272d; --ink2:#141519; --gold-on-ink:#e3b673;
+  --serif:'Cormorant Garamond','Iowan Old Style',Baskerville,'Times New Roman',serif;
+  --sans:'Open Sans',Arial,Helvetica,sans-serif;
+  --ui:'Montserrat',Arial,Helvetica,sans-serif;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html { font-size:17px; }
+body { background:var(--bg); color:var(--text); font-family:var(--sans); line-height:1.65; }
+a { color:var(--accent2); }
+a:hover { color:var(--text); }
+
+.top { background:var(--ink); color:#fff; padding:1.1rem 1.5rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+.top a { font-family:var(--ui); font-size:.85rem; font-weight:500; color:#fff; text-decoration:none; }
+.top a.home { font-family:var(--serif); font-size:1.35rem; font-weight:600; }
+.top a:hover { color:var(--gold-on-ink); }
+
+.hero { background:var(--ink2); color:#fff; text-align:center; padding:3.5rem 1.5rem 3rem; }
+.hero .eyebrow { font-family:var(--ui); font-size:.78rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-on-ink); }
+.hero h1 { font-family:var(--serif); font-weight:600; font-size:clamp(2.2rem,6vw,3.4rem); line-height:1.1; margin:.5rem 0 .9rem; text-wrap:balance; }
+.hero h1::after { content:''; display:block; width:64px; height:3px; background:var(--accent); margin:1rem auto 0; }
+.hero p { max-width:40rem; margin:0 auto; color:rgba(255,255,255,.78); font-size:.95rem; }
+
+main { max-width:820px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+
+.summary { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-bottom:3rem; }
+.summary div { background:var(--surface); padding:1.1rem 1rem; text-align:center; }
+.summary b { display:block; font-family:var(--serif); font-size:2rem; font-weight:600; line-height:1.1; color:var(--accent2); }
+.summary span { font-family:var(--ui); font-size:.78rem; color:var(--text2); }
+
+h2 { font-family:var(--serif); font-weight:600; font-size:1.9rem; line-height:1.2; margin:0 0 1.5rem; }
+h2.gap { margin-top:3.5rem; }
+
+.tl { list-style:none; border-left:2px solid var(--border); margin-left:.55rem; }
+.tl > li { position:relative; padding:0 0 2.4rem 1.9rem; }
+.tl > li:last-child { padding-bottom:0; }
+.tl > li::before { content:''; position:absolute; left:-9px; top:.3rem; width:16px; height:16px; border-radius:50%; background:var(--accent); border:3px solid var(--bg); box-shadow:0 0 0 2px var(--accent); }
+.tl > li.minor::before { background:var(--bg); }
+.date { font-family:var(--ui); font-size:.8rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--accent2); }
+.tl h3 { font-family:var(--serif); font-weight:600; font-size:1.45rem; line-height:1.25; margin:.15rem 0 .8rem; }
+.tl > li > p { font-size:.93rem; color:var(--text2); }
+
+.chg { background:var(--surface); padding:1rem 1.15rem; margin-top:.7rem; }
+.chg h4 { font-family:var(--ui); font-size:.92rem; font-weight:600; line-height:1.4; margin-bottom:.35rem; }
+.tag { display:inline-block; font-family:var(--ui); font-size:.68rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; background:var(--tint); color:var(--accent2); padding:.12rem .5rem; margin-right:.5rem; vertical-align:.08em; white-space:nowrap; }
+.chg p, .chg li { font-size:.9rem; color:var(--text2); }
+.chg ul { margin:.35rem 0 0 1.15rem; }
+.chg li { margin-bottom:.2rem; }
+.chg p + p { margin-top:.4rem; }
+
+.open { border-left:3px solid var(--accent); background:var(--tint); padding:1rem 1.15rem; }
+.open + .open { margin-top:.7rem; }
+.open h4 { font-family:var(--ui); font-size:.92rem; font-weight:600; margin-bottom:.25rem; }
+.open p { font-size:.9rem; color:var(--text2); }
+
+footer { background:var(--ink2); color:rgba(255,255,255,.7); text-align:center; font-family:var(--ui); font-size:.78rem; padding:1.6rem 1.5rem; }
+
+@media (max-width:560px) {
+  .summary { grid-template-columns:1fr; }
+  .tl > li { padding-left:1.4rem; }
+  .tag { display:table; margin:0 0 .3rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <a class="home" href="index.html">The Kaboff Cello School</a>
+  <a href="index.html">&larr; Back to the website</a>
+</div>
+
+<div class="hero">
+  <span class="eyebrow">For John &middot; not linked from the site</span>
+  <h1>Website Change Log</h1>
+  <p>Everything that has changed on thekaboffcelloschool.com, newest first. Last updated 30 December 2026.</p>
+</div>
+
+<main>
+
+  <div class="summary">
+    <div><b>17</b><span>new videos added in December</span></div>
+    <div><b>4</b><span>performance pages updated</span></div>
+    <div><b>2</b><span>questions waiting on John</span></div>
+  </div>
+
+  <h2>Waiting on John</h2>
+  <div class="open">
+    <h4>Bosmans title: &ldquo;Impressions&rdquo; or &ldquo;Impression&rdquo;?</h4>
+    <p>The page says &ldquo;Impressions&rdquo;. The email and the YouTube title say &ldquo;IMPRESSION&rdquo;. Tell Akash if it should be changed.</p>
+  </div>
+  <div class="open">
+    <h4>More Carnegie Hall links</h4>
+    <p>The 24 December email said more cello choir links were coming. They will be added to the 2026 Carnegie Hall Concert section when they arrive.</p>
+  </div>
+
+  <h2 class="gap">Timeline</h2>
+  <ol class="tl">
+
+    <li>
+      <div class="date">30 December 2026</div>
+      <h3>Carnegie Hall and Yom HaShoah videos</h3>
+
+      <div class="chg">
+        <h4><span class="tag">Cello Choir</span>New section: 2026 Carnegie Hall Concert</h4>
+        <p>Added at the top of the <a href="choir.html">Cello Choir Performances</a> page, with eight videos:</p>
+        <ul>
+          <li>Allegro Moderato &mdash; J.S. Bach</li>
+          <li>Ashokan Farewell &mdash; Jay Ungar</li>
+          <li>Overture to the Barber of Seville &mdash; Rossini</li>
+          <li>The Erlking &mdash; Schubert</li>
+          <li>Serenade &mdash; Goltermann</li>
+          <li>Jesu, Joy of Man's Desiring &mdash; J.S. Bach</li>
+          <li>Legend &mdash; Tchaikovsky</li>
+          <li>Prelude to a Te Deum &mdash; Marc Charpentier</li>
+        </ul>
+        <p>Titles are written the same way as the same pieces under 2026 Spring Fundraiser.</p>
+      </div>
+
+      <div class="chg">
+        <h4><span class="tag">John's Performances</span>Four more videos under 2026 Yom HaShoah Memorial Concert</h4>
+        <p>Added after the Bloch Abodah on the <a href="johns.html">John's Performances</a> page:</p>
+        <ul>
+          <li>Impressions, Henriette Bosmans, i. Cortege ii. Nuit Calme iii. En Espagne</li>
+          <li>Themes from Schindler's List, John Williams, i. Main Theme ii. Remembrances iii. Krakow Ghetto - Winter '41</li>
+          <li>Kaddisch, from &ldquo;Deux M&eacute;lodies H&eacute;bra&iuml;ques&rdquo;, M. Ravel</li>
+          <li>Louange &agrave; l'&Eacute;ternit&eacute; de J&eacute;sus, from the Quartet for the End of Time, Messiaen</li>
+        </ul>
+        <p>Spelling tidied from the emails: &ldquo;Lounge&rdquo; became &ldquo;Louange&rdquo;, and &ldquo;TIme&rdquo; became &ldquo;Time&rdquo;.</p>
+      </div>
+    </li>
+
+    <li>
+      <div class="date">27 December 2026</div>
+      <h3>New look, new videos, 2026&ndash;2027 Info Pak</h3>
+
+      <div class="chg">
+        <h4><span class="tag">Whole site</span>New look</h4>
+        <ul>
+          <li>New fonts: Open Sans for reading text, Montserrat for menus and buttons, Cormorant Garamond for titles.</li>
+          <li>Dark header and footer with white text.</li>
+          <li>Every page title now sits over a photo banner.</li>
+          <li>Home page: full-width Carnegie Hall photo, then four picture tiles linking to John Kaboff, Suzuki Lessons, Student Performances and Cello Choir.</li>
+          <li>Photos inside pages are larger and no longer have thin borders.</li>
+        </ul>
+        <p>All text, links and videos stayed the same, as did the gold accent colour and the display settings button.</p>
+      </div>
+
+      <div class="chg">
+        <h4><span class="tag">Whole site</span>2026&ndash;2027 Info Pak</h4>
+        <p>The new Info Pak PDF replaced the 2025&ndash;2026 one. It is now stored on the website itself, and every menu link and the download button on the Contact page point to it.</p>
+      </div>
+
+      <div class="chg">
+        <h4><span class="tag">Student Solo</span>Chris S: one more video</h4>
+        <p>Concerto in C Major, F. J. Haydn, 3rd movement, added to the Chris S card on the <a href="solo.html">Student Solo Performances</a> page.</p>
+      </div>
+
+      <div class="chg">
+        <h4><span class="tag">Student Solo</span>New student card: Tallulah</h4>
+        <p>Placed between Sophia C and Trevor S, with three videos:</p>
+        <ul>
+          <li>2026 Concerto in b minor, Op. 104, 1st movement, A. Dvorak</li>
+          <li>Concerto No. 2, Rondo, F. J. Haydn</li>
+          <li>Armadura</li>
+        </ul>
+      </div>
+
+      <div class="chg">
+        <h4><span class="tag">John's Performances</span>New listing: 2026 Yom HaShoah Memorial Concert</h4>
+        <p>Added at the top of the page, with John Kaboff, Cello and Ching-Yi (Kenny) Lin, Piano, and the first video: Abodah B. 66, (1929), Ernst Bloch.</p>
+      </div>
+
+      <div class="chg">
+        <h4><span class="tag">Chamber Music</span>Names corrected on 2026 Beethoven Piano Trios</h4>
+        <p>The names under that heading on the <a href="chamber.html">Chamber Music Performances</a> page were replaced with the three players John sent.</p>
+      </div>
+    </li>
+
+    <li class="minor">
+      <div class="date">12 July 2026</div>
+      <h3>Small update to Student Solo Performances</h3>
+      <p>One line changed on the solo page. No further detail was recorded.</p>
+    </li>
+
+    <li class="minor">
+      <div class="date">19 May 2026</div>
+      <h3>Styling update across the site</h3>
+      <p>The menus and page layout were revised on every page, along with the shared styles. No further detail was recorded.</p>
+    </li>
+
+    <li class="minor">
+      <div class="date">13 May 2026</div>
+      <h3>Browser tab icon added</h3>
+      <p>The site got its own small icon in the browser tab.</p>
+    </li>
+
+    <li class="minor">
+      <div class="date">9 May 2026</div>
+      <h3>Custom web address connected</h3>
+      <p>The site began answering at thekaboffcelloschool.com.</p>
+    </li>
+
+    <li class="minor">
+      <div class="date">30 April 2026</div>
+      <h3>First full revision</h3>
+      <p>All pages, the shared styles and the display settings were revised a few days after launch. No further detail was recorded.</p>
+    </li>
+
+    <li>
+      <div class="date">26 April 2026</div>
+      <h3>New website first uploaded</h3>
+      <p>Thirteen pages: Home, Biography, Suzuki Lessons, Student Solo, Chamber Music, Cello Choir, John's Performances, Teaching Materials, Competitions &amp; Youth Orchestras, Articles &amp; Press, Lectures, Cello Congresses and Contact.</p>
+    </li>
+
+  </ol>
+
+</main>
+
+<footer>The Kaboff Cello School &middot; Vienna, Virginia &middot; Website change log</footer>
+
+</body>
+</html>
